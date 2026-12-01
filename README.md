@@ -1,1 +1,3 @@
-PakKom V2.4: foto asli dan koreksi JPEG disimpan di IndexedDB saat Simpan & scan berikutnya. Rekap > Foto. Backup JSON mencakup foto. Foto lama yang tidak pernah disimpan tidak dapat dipulihkan. Skor pada foto adalah snapshot saat disimpan; edit rekap menampilkan skor terbaru terpisah. Data lokal dapat hilang jika browser dibersihkan.
+PakKom LJK Scanner V2.5
+
+Ganti index.html dan sw.js. Backup terlebih dahulu. Panduan dihapus. Deteksi menormalisasi orientasi berdasarkan sudut terpilih; periksa lingkaran sebelum Baca jawaban. Atur batas membuka layar khusus dengan rotasi dan zoom. Validasi kontras dapat menolak foto buram; ambil ulang jika diperlukan. Penyimpanan lama dipertahankan.
