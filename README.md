@@ -1,1 +1,1 @@
-V1.7: deteksi empat orientasi dan validasi pola bulatan. Upload index.html dan sw.js ke GitHub Pages. Live Scan, kamera foto, galeri tetap tersedia. Algoritma JavaScript lokal; bukan OpenCV.js. Uji perangkat diperlukan.
+V1.8: Live Scan dihapus. Ambil Foto Kamera atau Galeri; deteksi otomatis setelah foto dipilih. Mesin deteksi V1.7 dipertahankan. Ganti index.html dan sw.js di GitHub Pages. Uji perangkat diperlukan.
