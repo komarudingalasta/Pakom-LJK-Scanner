@@ -1,1 +1,4 @@
-V1.5: replace index.html and sw.js in GitHub Pages. Open HTTPS in Chrome, configure keys, press Live Scan once. Three nearby detections are combined by majority vote. Review ambiguous answers. No shutter required. Camera and real-sheet accuracy not tested.
+PakKom LJK Web V1.6
+
+Upload index.html dan sw.js ke GitHub Pages (HTTPS).
+Isi kunci dan skor. Pilih Live Scan, Ambil Foto Kamera, atau Galeri. Saat live, tombol Ambil foto sekarang membekukan frame dan memindai otomatis. Jika area gagal ditemukan, foto ulang. Deteksi otomatis belum diuji pada perangkat nyata.
