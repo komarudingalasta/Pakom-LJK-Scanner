@@ -1,6 +1,1 @@
-PakKom LJK Scanner v2.2
-Ganti index.html dan sw.js di GitHub Pages. Backup rekap sebelum update.
-Edit rekap dalam halaman, dialog internal, pencarian, panduan, nomor absen berikutnya. Penyimpanan lama tetap digunakan.
-
-
-V2.3: Atur batas LJK setelah foto. Geser empat sudut kotak PG, putar urutan jika perlu, lalu Terapkan batas untuk membaca ulang. Batal mengembalikan batas sebelumnya. Garis hijau juga tampil pada hasil koreksi JPG.
+PakKom V2.4: foto asli dan koreksi JPEG disimpan di IndexedDB saat Simpan & scan berikutnya. Rekap > Foto. Backup JSON mencakup foto. Foto lama yang tidak pernah disimpan tidak dapat dipulihkan. Skor pada foto adalah snapshot saat disimpan; edit rekap menampilkan skor terbaru terpisah. Data lokal dapat hilang jika browser dibersihkan.
