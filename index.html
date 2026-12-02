@@ -1,4 +1,4 @@
-<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PakKom LJK Scanner</title><style>*{box-sizing:border-box}body{margin:0;background:#f4f5f7;color:#202631;font:15px Arial,sans-serif}header{background:#102b4e;color:white;padding:16px;display:flex;align-items:center;justify-content:space-between}header strong{font-size:19px}header button{background:transparent;border:1px solid #ffffff66;padding:8px}main{max-width:720px;margin:auto;background:white;min-height:100vh}section{padding:16px;border-bottom:1px solid #dce1e7}h2{font-size:18px;margin:0 0 14px}h3{font-size:15px;margin:16px 0 8px}button{background:#164db0;color:white;border:0;border-radius:5px;padding:12px;font:inherit;cursor:pointer}button.alt{background:white;color:#173d79;border:1px solid #aab9cd}input,select{font:inherit;padding:9px;border:1px solid #b8c2cf;border-radius:4px;min-width:0;max-width:100%;background:white;color:#202631}label{display:block;margin:10px 0}small{color:#596575}.line{display:flex;gap:6px;align-items:center;margin:0;padding:8px 0;border-bottom:1px solid #e5e8ec;flex-wrap:wrap}.line input{width:70px;flex:1}.line select{width:85px}.line b{width:28px}canvas{width:100%;height:auto;display:block;touch-action:none}#keys{max-height:420px;overflow:auto}.score{font-size:44px;font-weight:bold;text-align:center;color:#102b4e;padding:8px}.stats{display:flex;justify-content:space-around;text-align:center;padding:12px 0}.good{color:#15723b}.bad{color:#b91c1c}.warn{color:#a16207}[hidden]{display:none!important}button:disabled{opacity:.45}.wide{width:100%;margin-top:10px}.bar{display:flex;gap:8px;align-items:center;justify-content:space-between}.bar button{flex:1}.preview{background:#20252c;color:#d6dbe2;text-align:center;padding:42px 10px;margin:12px 0}.field{display:flex;align-items:center;justify-content:space-between;gap:10px}.field input,.field select{width:110px}.identity input{width:100%}.identity .bar input{width:50%}details{margin:16px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}#hint{font-size:13px}footer{text-align:center;padding:14px;color:#667085;font-size:12px}.line small{flex-basis:100%;padding-left:34px}header{padding:10px 14px;min-height:52px}header strong{font-size:17px;display:flex;align-items:center;gap:8px}header button{border:0}main{padding-bottom:75px}section{padding:14px}#keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;max-height:none;overflow:visible}#keys.custom{grid-template-columns:1fr}.keyrow{display:flex;align-items:center;gap:3px;padding:5px 0;border-bottom:1px solid #eee}.keyrow b{font-size:12px;width:22px;flex-shrink:0}.keyrow button{flex:1;min-width:0;padding:9px 0;background:white;color:#26374d;border:1px solid #ccd4df}.keyrow button.active{background:#164db0;color:white;border-color:#164db0}.custom .keyrow{flex-wrap:wrap}.custom .keyrow input{width:29%;flex:1}.preview{aspect-ratio:4/3;display:grid;place-content:center;gap:12px;margin:12px 0;padding:0}.preview svg{margin:auto;opacity:.6}.capture{display:flex;align-items:center;justify-content:space-around;padding:12px 0}.capture button{background:white;color:#102b4e;display:grid;justify-items:center;gap:6px;font-size:12px}.capture #takePhoto svg{background:#164db0;color:white;border-radius:50%;padding:16px;width:64px;height:64px}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,720px);background:white;border-top:1px solid #ddd;display:flex;z-index:5;padding-bottom:env(safe-area-inset-bottom)}.nav button{flex:1;background:white;color:#526174;display:grid;justify-items:center;gap:4px;font-size:12px;padding:10px}.nav button.active{color:#164db0;font-weight:bold}svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.sticky{position:sticky;bottom:65px;background:white;padding:8px 0;z-index:2}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:9px 6px;border-bottom:1px solid #ddd;text-align:left;white-space:nowrap}td button{padding:6px;font-size:12px}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}.filters select{width:100%}#common{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#common label{display:grid;gap:4px}#common input{width:100%}footer{padding:8px}@media(max-width:350px){#keys{grid-template-columns:1fr}} #editForm input{display:block;width:100%;margin-top:6px}#editForm label{margin:14px 0}dialog{border:0;border-radius:10px;width:min(90%,400px);padding:20px;color:#202631}dialog::backdrop{background:#10182899}#toast{position:fixed;bottom:76px;left:50%;transform:translateX(-50%);background:#202631;color:white;padding:12px 18px;border-radius:6px;z-index:20;width:max-content;max-width:90%}header{min-height:56px}#workspace .preview{margin-bottom:0}.capture{padding:18px 0}#guidePage li{margin:10px 0} #photo.adjusting{touch-action:none;cursor:crosshair} #boundaryTools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0} #boundaryTools button{flex:1;min-width:110px}#savedPhoto{display:block;width:100%;height:auto}#photoPage .bar{flex-wrap:wrap}#scan.editingArea{position:fixed;inset:0;z-index:30;background:white;overflow:auto;padding:12px 12px 24px;overscroll-behavior:contain}#scan.editingArea #areaViewport{max-height:55dvh;overflow:auto;background:#20262e}#areaViewport canvas{max-width:none}#scan.editingArea #areaActions{position:sticky;bottom:0;background:white;padding:8px 0}#areaZoomRow{display:none}#scan.editingArea #areaZoomRow{display:block}#scan.editingArea #read{display:none}#scan.editingArea #reset{display:none}main{padding-bottom:110px}.capture{justify-content:center;gap:40px}</style><main><header><strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M5 12h14"/></svg> PakKom LJK Scanner</strong></header><section id="setup" hidden><h2>Pengaturan ujian</h2><label>Nama ujian <input id="examName" placeholder="Contoh: ASAS Matematika" style="width:100%"></label><label class="field">Jumlah soal <input id="n" type="number" min="1" max="50" value="40"></label><label class="field">Bobot <select id="mode"><option value="same">Seragam</option><option value="custom">Per nomor</option></select></label><div id="common"><label class="field">Benar <input id="right" type="number" step="any" value="2.5"></label><label class="field">Salah <input id="wrong" type="number" step="any" value="0"></label><label class="field">Kosong <input id="blank" type="number" step="any" value="0"></label></div><label class="field">Maks. esai (opsional) <input id="essayMax" type="number" min="0" step="any" placeholder="–"></label><h3>Kunci jawaban</h3><small id="keyLegend"></small><div id="keys"></div><div class="sticky"><button class="wide" id="save">Simpan pengaturan</button></div><small id="status"></small><button type="button" class="alt" id="diagnostics">Cek kompatibilitas</button><pre id="diagOutput" hidden style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><footer>PakKom Scanner · v2.6</footer></section><section id="workspace"><div class="bar"><div><h2 style="margin:0">Pemindaian</h2><small id="examSummary"></small></div></div><div id="placeholder" class="preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M5 12h14"/></svg><span>Belum ada foto LJK</span></div><div class="capture"><button id="pickGallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m3 18 7-7 4 4 3-3 4 4"/></svg>Galeri</button><button id="autoCapture" style="background:#194da8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M5 12h14"/></svg>Auto Capture</button><button id="takePhoto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h4l2-3h4l2 3h4v14H4z"/><circle cx="12" cy="13" r="4"/></svg>Foto Manual</button></div><div id="livePanel" hidden style="background:#182331;color:white;padding:12px;border-radius:12px;margin:12px 0"><div style="position:relative;line-height:0"><video id="liveVideo" autoplay muted playsinline style="width:100%;max-height:65vh;object-fit:contain;background:#111"></video><canvas id="liveOverlay" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none"></canvas></div><p id="liveStatus" role="status">Membuka kamera…</p><div class="bar"><button id="liveShot" disabled>Ambil sekarang</button><button id="liveTorch" hidden>Flash</button><button id="liveClose" class="alt">Batal</button></div></div><input hidden id="camera" type="file" accept="image/*" capture="environment"><input hidden id="gallery" type="file" accept="image/*"><div id="scan" hidden><p id="hint"></p><div id="areaViewport"><canvas id="photo"></canvas></div><label id="areaZoomRow">Zoom <input id="areaZoom" type="range" min="100" max="250" value="100"></label><div class="bar"><button class="alt" id="rotateLeft">Putar kiri 90°</button><button class="alt" id="rotateRight">Putar kanan 90°</button></div><div id="areaActions"><div id="boundaryTools"><button class="alt" id="adjustBoundary">Atur batas LJK</button><button class="alt" id="rotateBoundary">Putar urutan sudut</button><button class="alt" id="cancelBoundary" hidden>Batal</button></div></div><label>Sensitivitas arsiran <input id="sens" type="range" min="15" max="65" value="25"> <span id="sv">25%</span></label><small>Geser ke kiri jika arsiran tidak terbaca. Periksa posisi lingkaran biru.</small><div class="bar"><button class="alt" id="reset">Deteksi ulang</button><button id="read" disabled>Baca jawaban</button></div></div></section><section id="result" hidden><h2>Hasil koreksi</h2><div class="bar" id="photoModes"><button class="alt" data-view="original">Foto asli</button><button class="alt" data-view="detect">Deteksi</button><button data-view="graded">Hasil koreksi</button></div><div style="overflow:auto;background:#eee" id="gradedWrap"><canvas id="gradedPhoto" aria-label="Foto hasil koreksi"></canvas></div><label class="field">Perbesar foto <input id="photoZoom" type="range" min="100" max="300" value="100"></label><small>✓ Benar · × Salah · − Kosong · ? Ganda</small><button class="wide alt" id="downloadPhoto">Unduh foto koreksi (JPG)</button><div style="text-align:center"><small>Nilai akhir</small></div><div class="score" id="score"></div><div id="stats" class="stats"></div><h3>Penilaian</h3><label class="field">Nilai PG <input id="pgEdit" type="number" step="any"></label><small id="autoPG"></small> <button id="restorePG" class="alt" style="padding:6px">Gunakan nilai otomatis</button><label class="field">Total nilai esai <input id="essay" type="number" min="0" step="any" placeholder="Opsional"></label><small id="scoreWarning" role="status"></small><div class="identity"><h3>Identitas siswa <small>(opsional)</small></h3><input id="student" placeholder="Nama siswa" aria-label="Nama siswa"><div class="bar" style="margin-top:8px"><input id="className" placeholder="Kelas" aria-label="Kelas"><input id="attendance" placeholder="No. absen" aria-label="Nomor absen"></div></div><section id="verifyPanel" hidden></section><details id="detail"><summary>Rincian jawaban / koreksi manual</summary><small>Periksa jawaban ganda dan ubah pilihan jika perlu.</small><div id="answers"></div></details><button class="wide" id="saveResult">Simpan &amp; scan berikutnya</button><button class="wide alt" id="next">Scan tanpa menyimpan</button></section><section id="recap" hidden><h2>Rekap nilai</h2><div class="filters"><select id="filterClass" aria-label="Kelas"></select><select id="filterExam" aria-label="Ujian"></select></div><input id="searchName" placeholder="Cari nama atau absen" style="width:100%;margin-top:12px"><p id="recapStats"></p><button id="export" class="wide">Unduh Excel (.xlsx)</button><div class="tablewrap"><table><thead><tr><th>Absen</th><th>Nama</th><th>Kelas</th><th>Ujian</th><th>PG</th><th>Esai</th><th>Nilai</th><th>Aksi</th></tr></thead><tbody id="records"></tbody></table></div><div class="bar"><button id="backup" class="alt">Backup</button><button id="restore" class="alt">Restore</button></div><input id="backupFile" type="file" accept=".json" hidden></section><section id="photoPage" hidden><button class="alt" id="photoBack">Kembali ke rekap</button><h2 style="margin-top:14px">Foto LJK siswa</h2><p id="savedIdentity"></p><p id="savedNotice"></p><div class="bar"><button id="savedOriginal" class="alt">Foto asli</button><button id="savedGraded">Hasil koreksi</button></div><div style="overflow:auto;margin-top:12px"><img id="savedPhoto" alt="Foto LJK tersimpan"></div><label>Perbesar <input id="savedZoom" type="range" min="100" max="300" value="100"></label><button id="savedDownload" class="wide">Unduh foto JPG</button></section><section id="editPage" hidden><button id="editBack" class="alt">← Kembali</button><h2 style="margin-top:16px">Edit hasil koreksi</h2><form id="editForm"><label>Nama siswa<input id="editName"></label><div class="filters"><label>Kelas<input id="editClass"></label><label>No. absen<input id="editAbsen"></label></div><label>Ujian<input id="editExam"></label><div class="filters"><label>Nilai PG<input id="editPG" type="number" step="any" required></label><label>Nilai esai (opsional)<input id="editEssay" type="number" min="0" step="any"></label></div><div class="bar"><strong>Nilai akhir</strong><strong id="editTotal"></strong></div><button class="wide" type="submit">Simpan perubahan</button></form></section><dialog id="appDialog"><h3 id="dialogTitle">Konfirmasi</h3><p id="dialogText"></p><div class="bar" id="dialogActions"></div></dialog><div id="toast" role="status" hidden></div><nav class="nav"><button id="navScan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M5 12h14"/></svg>Scanner</button><button id="navRecap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h8"/></svg>Rekap</button><button id="navSetup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 3 1-1h4l1 3 3 1 3-1 2 4-2 2v2l2 2-2 4-3-1-3 1-1 3h-4l-1-3-3-1-3 1-2-4 2-2v-2L1 9l2-4 3 1 3-1z"/><circle cx="12" cy="12" r="3"/></svg>Pengaturan</button></nav></main><script>(function(){window.pakkomReady=false;function report(e){window.pakkomLastError=String(e.message||e.reason||e);var t=document.getElementById('toast');if(t){t.textContent='Kesalahan aplikasi: '+window.pakkomLastError;t.hidden=false;}}window.addEventListener('error',report);window.addEventListener('unhandledrejection',report);window.addEventListener('load',function(){if(!window.pakkomReady){var t=document.getElementById('toast');t.hidden=false;t.textContent='Aplikasi gagal dimulai. Buka di Chrome terbaru. '+(window.pakkomLastError||'');}});if(!Object.fromEntries)Object.fromEntries=function(a){var o={};a.forEach(function(p){o[p[0]]=p[1]});return o};if(!Object.entries)Object.entries=function(o){return Object.keys(o).map(function(k){return [k,o[k]]})};if(!Array.prototype.includes)Array.prototype.includes=function(v){return this.indexOf(v)!==-1};if(!String.prototype.includes)String.prototype.includes=function(v){return this.indexOf(v)!==-1};if(!String.prototype.padStart)String.prototype.padStart=function(n,p){var s=String(this);p=p||' ';while(s.length<n)s=p+s;return s.slice(-Math.max(n,this.length))};if(!Element.prototype.append)Element.prototype.append=function(){for(var i=0;i<arguments.length;i++)this.appendChild(arguments[i])};if(!Element.prototype.replaceChildren)Element.prototype.replaceChildren=function(){while(this.firstChild)this.removeChild(this.firstChild);for(var i=0;i<arguments.length;i++)this.appendChild(arguments[i])};})();</script><script>var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, generator) {
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PakKom LJK Scanner</title><style>*{box-sizing:border-box}body{margin:0;background:#f4f5f7;color:#202631;font:15px Arial,sans-serif}header{background:#102b4e;color:white;padding:16px;display:flex;align-items:center;justify-content:space-between}header strong{font-size:19px}header button{background:transparent;border:1px solid #ffffff66;padding:8px}main{max-width:720px;margin:auto;background:white;min-height:100vh}section{padding:16px;border-bottom:1px solid #dce1e7}h2{font-size:18px;margin:0 0 14px}h3{font-size:15px;margin:16px 0 8px}button{background:#164db0;color:white;border:0;border-radius:5px;padding:12px;font:inherit;cursor:pointer}button.alt{background:white;color:#173d79;border:1px solid #aab9cd}input,select{font:inherit;padding:9px;border:1px solid #b8c2cf;border-radius:4px;min-width:0;max-width:100%;background:white;color:#202631}label{display:block;margin:10px 0}small{color:#596575}.line{display:flex;gap:6px;align-items:center;margin:0;padding:8px 0;border-bottom:1px solid #e5e8ec;flex-wrap:wrap}.line input{width:70px;flex:1}.line select{width:85px}.line b{width:28px}canvas{width:100%;height:auto;display:block;touch-action:none}#keys{max-height:420px;overflow:auto}.score{font-size:44px;font-weight:bold;text-align:center;color:#102b4e;padding:8px}.stats{display:flex;justify-content:space-around;text-align:center;padding:12px 0}.good{color:#15723b}.bad{color:#b91c1c}.warn{color:#a16207}[hidden]{display:none!important}button:disabled{opacity:.45}.wide{width:100%;margin-top:10px}.bar{display:flex;gap:8px;align-items:center;justify-content:space-between}.bar button{flex:1}.preview{background:#20252c;color:#d6dbe2;text-align:center;padding:42px 10px;margin:12px 0}.field{display:flex;align-items:center;justify-content:space-between;gap:10px}.field input,.field select{width:110px}.identity input{width:100%}.identity .bar input{width:50%}details{margin:16px 0}summary{cursor:pointer;font-weight:bold;padding:10px 0}#hint{font-size:13px}footer{text-align:center;padding:14px;color:#667085;font-size:12px}.line small{flex-basis:100%;padding-left:34px}header{padding:10px 14px;min-height:52px}header strong{font-size:17px;display:flex;align-items:center;gap:8px}header button{border:0}main{padding-bottom:75px}section{padding:14px}#keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;max-height:none;overflow:visible}#keys.custom{grid-template-columns:1fr}.keyrow{display:flex;align-items:center;gap:3px;padding:5px 0;border-bottom:1px solid #eee}.keyrow b{font-size:12px;width:22px;flex-shrink:0}.keyrow button{flex:1;min-width:0;padding:9px 0;background:white;color:#26374d;border:1px solid #ccd4df}.keyrow button.active{background:#164db0;color:white;border-color:#164db0}.custom .keyrow{flex-wrap:wrap}.custom .keyrow input{width:29%;flex:1}.preview{aspect-ratio:4/3;display:grid;place-content:center;gap:12px;margin:12px 0;padding:0}.preview svg{margin:auto;opacity:.6}.capture{display:flex;align-items:center;justify-content:space-around;padding:12px 0}.capture button{background:white;color:#102b4e;display:grid;justify-items:center;gap:6px;font-size:12px}.capture #takePhoto svg{background:#164db0;color:white;border-radius:50%;padding:16px;width:64px;height:64px}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,720px);background:white;border-top:1px solid #ddd;display:flex;z-index:5;padding-bottom:env(safe-area-inset-bottom)}.nav button{flex:1;background:white;color:#526174;display:grid;justify-items:center;gap:4px;font-size:12px;padding:10px}.nav button.active{color:#164db0;font-weight:bold}svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.sticky{position:sticky;bottom:65px;background:white;padding:8px 0;z-index:2}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:9px 6px;border-bottom:1px solid #ddd;text-align:left;white-space:nowrap}td button{padding:6px;font-size:12px}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}.filters select{width:100%}#common{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#common label{display:grid;gap:4px}#common input{width:100%}footer{padding:8px}@media(max-width:350px){#keys{grid-template-columns:1fr}} #editForm input{display:block;width:100%;margin-top:6px}#editForm label{margin:14px 0}dialog{border:0;border-radius:10px;width:min(90%,400px);padding:20px;color:#202631}dialog::backdrop{background:#10182899}#toast{position:fixed;bottom:76px;left:50%;transform:translateX(-50%);background:#202631;color:white;padding:12px 18px;border-radius:6px;z-index:20;width:max-content;max-width:90%}header{min-height:56px}#workspace .preview{margin-bottom:0}.capture{padding:18px 0}#guidePage li{margin:10px 0} #photo.adjusting{touch-action:none;cursor:crosshair} #boundaryTools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0} #boundaryTools button{flex:1;min-width:110px}#savedPhoto{display:block;width:100%;height:auto}#photoPage .bar{flex-wrap:wrap}#scan.editingArea{position:fixed;inset:0;z-index:30;background:white;overflow:auto;padding:12px 12px 24px;overscroll-behavior:contain}#scan.editingArea #areaViewport{max-height:55dvh;overflow:auto;background:#20262e}#areaViewport canvas{max-width:none}#scan.editingArea #areaActions{position:sticky;bottom:0;background:white;padding:8px 0}#areaZoomRow{display:none}#scan.editingArea #areaZoomRow{display:block}#scan.editingArea #read{display:none}#scan.editingArea #reset{display:none}main{padding-bottom:110px}.capture{justify-content:center;gap:40px}</style><main><header><strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M5 12h14"/></svg> PakKom LJK Scanner</strong></header><section id="setup" hidden><h2>Pengaturan ujian</h2><label>Nama ujian <input id="examName" placeholder="Contoh: ASAS Matematika" style="width:100%"></label><label class="field">Jumlah soal <input id="n" type="number" min="1" max="50" value="40"></label><label class="field">Bobot <select id="mode"><option value="same">Seragam</option><option value="custom">Per nomor</option></select></label><div id="common"><label class="field">Benar <input id="right" type="number" step="any" value="2.5"></label><label class="field">Salah <input id="wrong" type="number" step="any" value="0"></label><label class="field">Kosong <input id="blank" type="number" step="any" value="0"></label></div><label class="field">Maks. esai (opsional) <input id="essayMax" type="number" min="0" step="any" placeholder="–"></label><h3>Kunci jawaban</h3><small id="keyLegend"></small><div id="keys"></div><div class="sticky"><button class="wide" id="save">Simpan pengaturan</button></div><small id="status"></small><button type="button" class="alt" id="diagnostics">Cek kompatibilitas</button><pre id="diagOutput" hidden style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><footer>PakKom Scanner · v2.8</footer></section><section id="workspace"><div class="bar"><div><h2 style="margin:0">Pemindaian</h2><small id="examSummary"></small></div></div><div id="placeholder" class="preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M5 12h14"/></svg><span>Belum ada foto LJK</span></div><div class="capture"><button id="pickGallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m3 18 7-7 4 4 3-3 4 4"/></svg>Galeri</button><button id="takePhoto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h4l2-3h4l2 3h4v14H4z"/><circle cx="12" cy="13" r="4"/></svg>Ambil Foto</button></div><input hidden id="camera" type="file" accept="image/*" capture="environment"><input hidden id="gallery" type="file" accept="image/*"><div id="scan" hidden><p id="hint"></p><div id="areaViewport"><canvas id="photo"></canvas></div><label id="areaZoomRow">Zoom <input id="areaZoom" type="range" min="100" max="250" value="100"></label><div class="bar"><button class="alt" id="rotateLeft">Putar kiri 90°</button><button class="alt" id="rotateRight">Putar kanan 90°</button></div><div id="areaActions"><div id="boundaryTools"><button class="alt" id="adjustBoundary">Atur batas LJK</button><button class="alt" id="rotateBoundary">Putar urutan sudut</button><button class="alt" id="cancelBoundary" hidden>Batal</button></div></div><label>Sensitivitas arsiran <input id="sens" type="range" min="15" max="65" value="25"> <span id="sv">25%</span></label><small>Geser ke kiri jika arsiran tidak terbaca. Periksa posisi lingkaran biru.</small><div class="bar"><button class="alt" id="reset">Deteksi ulang</button><button id="read" disabled>Baca jawaban</button></div></div></section><section id="result" hidden><h2>Hasil koreksi</h2><div class="bar" id="photoModes"><button class="alt" data-view="original">Foto asli</button><button class="alt" data-view="detect">Deteksi</button><button data-view="graded">Hasil koreksi</button></div><div style="overflow:auto;background:#eee" id="gradedWrap"><canvas id="gradedPhoto" aria-label="Foto hasil koreksi"></canvas></div><label class="field">Perbesar foto <input id="photoZoom" type="range" min="100" max="300" value="100"></label><small>✓ Benar · × Salah · − Kosong · ? Ganda</small><button class="wide alt" id="downloadPhoto">Unduh foto koreksi (JPG)</button><div style="text-align:center"><small>Nilai akhir</small></div><div class="score" id="score"></div><div id="stats" class="stats"></div><h3>Penilaian</h3><label class="field">Nilai PG <input id="pgEdit" type="number" step="any"></label><small id="autoPG"></small> <button id="restorePG" class="alt" style="padding:6px">Gunakan nilai otomatis</button><label class="field">Total nilai esai <input id="essay" type="number" min="0" step="any" placeholder="Opsional"></label><small id="scoreWarning" role="status"></small><div class="identity"><h3>Identitas siswa <small>(opsional)</small></h3><input id="student" placeholder="Nama siswa" aria-label="Nama siswa"><div class="bar" style="margin-top:8px"><input id="className" placeholder="Kelas" aria-label="Kelas"><input id="attendance" placeholder="No. absen" aria-label="Nomor absen"></div></div><details id="detail"><summary>Rincian jawaban / koreksi manual</summary><small>Periksa jawaban ganda dan ubah pilihan jika perlu.</small><div id="answers"></div></details><button class="wide" id="saveResult">Simpan &amp; scan berikutnya</button><button class="wide alt" id="next">Scan tanpa menyimpan</button></section><section id="recap" hidden><h2>Rekap nilai</h2><div class="filters"><select id="filterClass" aria-label="Kelas"></select><select id="filterExam" aria-label="Ujian"></select></div><input id="searchName" placeholder="Cari nama atau absen" style="width:100%;margin-top:12px"><p id="recapStats"></p><button id="export" class="wide">Unduh Excel (.xlsx)</button><div class="tablewrap"><table><thead><tr><th>Absen</th><th>Nama</th><th>Kelas</th><th>Ujian</th><th>PG</th><th>Esai</th><th>Nilai</th><th>Aksi</th></tr></thead><tbody id="records"></tbody></table></div><div class="bar"><button id="backup" class="alt">Backup</button><button id="restore" class="alt">Restore</button></div><input id="backupFile" type="file" accept=".json" hidden></section><section id="photoPage" hidden><button class="alt" id="photoBack">Kembali ke rekap</button><h2 style="margin-top:14px">Foto LJK siswa</h2><p id="savedIdentity"></p><p id="savedNotice"></p><div class="bar"><button id="savedOriginal" class="alt">Foto asli</button><button id="savedGraded">Hasil koreksi</button></div><div style="overflow:auto;margin-top:12px"><img id="savedPhoto" alt="Foto LJK tersimpan"></div><label>Perbesar <input id="savedZoom" type="range" min="100" max="300" value="100"></label><button id="savedDownload" class="wide">Unduh foto JPG</button></section><section id="editPage" hidden><button id="editBack" class="alt">← Kembali</button><h2 style="margin-top:16px">Edit hasil koreksi</h2><form id="editForm"><label>Nama siswa<input id="editName"></label><div class="filters"><label>Kelas<input id="editClass"></label><label>No. absen<input id="editAbsen"></label></div><label>Ujian<input id="editExam"></label><div class="filters"><label>Nilai PG<input id="editPG" type="number" step="any" required></label><label>Nilai esai (opsional)<input id="editEssay" type="number" min="0" step="any"></label></div><div class="bar"><strong>Nilai akhir</strong><strong id="editTotal"></strong></div><button class="wide" type="submit">Simpan perubahan</button></form></section><dialog id="appDialog"><h3 id="dialogTitle">Konfirmasi</h3><p id="dialogText"></p><div class="bar" id="dialogActions"></div></dialog><div id="toast" role="status" hidden></div><nav class="nav"><button id="navScan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M5 12h14"/></svg>Scanner</button><button id="navRecap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h8"/></svg>Rekap</button><button id="navSetup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 3 1-1h4l1 3 3 1 3-1 2 4-2 2v2l2 2-2 4-3-1-3 1-1 3h-4l-1-3-3-1-3 1-2-4 2-2v-2L1 9l2-4 3 1 3-1z"/><circle cx="12" cy="12" r="3"/></svg>Pengaturan</button></nav></main><script>(function(){window.pakkomReady=false;function report(e){window.pakkomLastError=String(e.message||e.reason||e);var t=document.getElementById('toast');if(t){t.textContent='Kesalahan aplikasi: '+window.pakkomLastError;t.hidden=false;}}window.addEventListener('error',report);window.addEventListener('unhandledrejection',report);window.addEventListener('load',function(){if(!window.pakkomReady){var t=document.getElementById('toast');t.hidden=false;t.textContent='Aplikasi gagal dimulai. Buka di Chrome terbaru. '+(window.pakkomLastError||'');}});if(!Object.fromEntries)Object.fromEntries=function(a){var o={};a.forEach(function(p){o[p[0]]=p[1]});return o};if(!Object.entries)Object.entries=function(o){return Object.keys(o).map(function(k){return [k,o[k]]})};if(!Array.prototype.includes)Array.prototype.includes=function(v){return this.indexOf(v)!==-1};if(!String.prototype.includes)String.prototype.includes=function(v){return this.indexOf(v)!==-1};if(!String.prototype.padStart)String.prototype.padStart=function(n,p){var s=String(this);p=p||' ';while(s.length<n)s=p+s;return s.slice(-Math.max(n,this.length))};if(!Element.prototype.append)Element.prototype.append=function(){for(var i=0;i<arguments.length;i++)this.appendChild(arguments[i])};if(!Element.prototype.replaceChildren)Element.prototype.replaceChildren=function(){while(this.firstChild)this.removeChild(this.firstChild);for(var i=0;i<arguments.length;i++)this.appendChild(arguments[i])};})();</script><script>var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
         function fulfilled(value) { try { step(generator.next(value)); } catch (e) { reject(e); } }
@@ -398,7 +398,7 @@ $('read').onclick = () => { if (adjusting || !validBoundary(points))
         for (let b = -13; b <= 13; b++)
             if (a * a + b * b >= 121 && a * a + b * b <= 169)
                 bg.push(lum(x + a, y + b)); bg.sort((a, b) => a - b); let base = Math.max(1, bg[Math.floor(bg.length * .8)]); return core.reduce((sum, v) => sum + Math.max(0, 1 - v / base), 0) / core.length; }
-    answers = coords.slice(0, cfg.n).map(row => { let scores = row.map(([x, y]) => darkness(x, y)); let threshold = +$('sens').value / 100; let base = Math.min(...scores); let hit = scores.map((v, i) => v >= Math.max(.12, threshold * .65) && v - base >= .10 ? letters[i] : null).filter(Boolean); let sorted = [...scores].sort((a, b) => b - a), cut = Math.max(.12, threshold * .65), reason = hit.length > 1 ? 'Jawaban ganda' : sorted[0] >= cut * .65 && (!hit.length || sorted[0] - sorted[1] < .12 || sorted[1] - base >= .065) ? 'Arsiran meragukan' : ''; return { value: hit.length > 1 ? '?' : hit[0] || '', scores, reason, verified: !reason }; });
+    answers = coords.slice(0, cfg.n).map(row => { let scores = row.map(([x, y]) => darkness(x, y)); let threshold = +$('sens').value / 100; let base = Math.min(...scores); let hit = scores.map((v, i) => v >= Math.max(.12, threshold * .65) && v - base >= .10 ? letters[i] : null).filter(Boolean); let sorted = [...scores].sort((a, b) => b - a), cut = Math.max(.12, threshold * .65), reason = hit.length > 1 ? 'Jawaban ganda' : sorted[0] >= cut * .65 && (!hit.length || sorted[0] - sorted[1] < .12 || sorted[1] - base >= .065) ? 'Arsiran meragukan' : ''; return { value: hit.length > 1 ? '?' : hit[0] || '', scores, reason }; });
     draw();
     pgOverride = false;
     show();
@@ -412,11 +412,9 @@ catch (e) {
 $('sens').oninput = () => { $('sv').textContent = $('sens').value + '%'; };
 function show() { let good = 0, bad = 0, blank = 0, amb = 0, total = 0; let out = $('answers'); out.innerHTML = ''; answers.forEach((a, i) => { let r = cfg.rows[i], v = a.value, cl; if (v === '?') {
     amb++;
+    bad++;
     cl = 'warn';
-    if (a.verified) {
-        bad++;
-        total += +r.wrong;
-    }
+    total += +r.wrong;
 }
 else if (v === '') {
     blank++;
@@ -432,44 +430,9 @@ else {
     bad++;
     total += +r.wrong;
     cl = 'bad';
-} let row = document.createElement('div'); row.className = 'line ' + cl; row.innerHTML = `<b>${i + 1}.</b><select><option value="">Kosong</option>${letters.map(l => `<option>${l}</option>`).join('')}<option value="?">Ganda</option></select><span>Kunci: ${r.key}</span><small>${a.scores.map((s, j) => letters[j] + ':' + Math.round(s * 100) + '%').join(' ')}</small>`; let sel = row.querySelector('select'); sel.value = v; sel.onchange = () => { a.value = sel.value; a.verified = true; pgOverride = false; show(); }; out.append(row); }); autoTotal = total; ambiguous = answers.filter(a => a.reason && !a.verified).length; if (!pgOverride)
-    $('pgEdit').value = Number(total.toFixed(4)); updateScore(); $('stats').innerHTML = `<span class="good">${good}<br>Benar</span><span class="bad">${bad}<br>Salah</span><span>${blank}<br>Kosong</span><span class="warn">${amb}<br>Ganda</span>`; $('result').hidden = false; renderVerify(); }
-let autoTotal = 0, ambiguous = 0, pgOverride = false;
-function renderVerify() { const panel = $('verifyPanel'); panel.replaceChildren(); const pending = answers.map((a, i) => ({ a, i })).filter(({ a }) => a.reason); panel.hidden = !pending.length; if (!pending.length)
-    return; const title = document.createElement('h3'); title.textContent = 'Verifikasi jawaban · ' + pending.filter(({ a }) => !a.verified).length + ' belum diperiksa'; panel.append(title); const map = homography(); for (const { a, i } of pending) {
-    const item = document.createElement('div');
-    item.style.cssText = 'border-bottom:1px solid #ddd;padding:12px 0';
-    const label = document.createElement('p');
-    label.textContent = 'No. ' + (i + 1) + ' · ' + a.reason + (a.verified ? ' · Terverifikasi' : '');
-    item.append(label);
-    const crop = document.createElement('canvas');
-    crop.width = 480;
-    crop.height = 100;
-    crop.style.cssText = 'width:100%;max-width:480px;height:auto;display:block';
-    const g = crop.getContext('2d');
-    const [x, y] = coords[i][0];
-    const [xx, yy] = coords[i][3];
-    const corners = [[x - 15, y - 14], [xx + 15, yy - 14], [xx + 15, yy + 14], [x - 15, y + 14]].map(p => map(...p));
-    const xs = corners.map(p => p[0]), ys = corners.map(p => p[1]);
-    const l = Math.max(0, Math.floor(Math.min(...xs))), t = Math.max(0, Math.floor(Math.min(...ys))), w = Math.min(cv.width - l, Math.ceil(Math.max(...xs)) - l), ht = Math.min(cv.height - t, Math.ceil(Math.max(...ys)) - t);
-    if (w > 0 && ht > 0) {
-        const scale = Math.min(480 / w, 100 / ht);
-        g.drawImage(img, l * img.width / cv.width, t * img.height / cv.height, w * img.width / cv.width, ht * img.height / cv.height, (480 - w * scale) / 2, (100 - ht * scale) / 2, w * scale, ht * scale);
-    }
-    item.append(crop);
-    const row = document.createElement('div');
-    row.style.cssText = 'display:flex;flex-wrap:wrap;gap:5px;margin-top:8px';
-    for (const [v, text] of [['A', 'A'], ['B', 'B'], ['C', 'C'], ['D', 'D'], ['', 'Kosong'], ['?', 'Ganda']]) {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.textContent = text;
-        b.className = a.verified && a.value === v ? '' : 'alt';
-        b.onclick = () => { a.value = v; a.verified = true; pgOverride = false; show(); };
-        row.append(b);
-    }
-    item.append(row);
-    panel.append(item);
-} }
+} let row = document.createElement('div'); row.className = 'line ' + cl; row.innerHTML = `<b>${i + 1}.</b><select><option value="">Kosong</option>${letters.map(l => `<option>${l}</option>`).join('')}<option value="?">Ganda</option></select><span>Kunci: ${r.key}</span><small>${a.scores.map((s, j) => letters[j] + ':' + Math.round(s * 100) + '%').join(' ')}</small>`; let sel = row.querySelector('select'); sel.value = v; sel.onchange = () => { a.value = sel.value; pgOverride = false; show(); }; out.append(row); }); autoTotal = total; if (!pgOverride)
+    $('pgEdit').value = Number(total.toFixed(4)); updateScore(); $('stats').innerHTML = `<span class="good">${good}<br>Benar</span><span class="bad">${bad}<br>Salah (termasuk ganda)</span><span>${blank}<br>Kosong</span><span class="warn">${amb}<br>Ganda</span>`; $('result').hidden = false; }
+let autoTotal = 0, pgOverride = false;
 let photoView = 'graded';
 function paintGraded(target, mode) {
     if (!img || points.length !== 4 || !answers.length)
@@ -507,8 +470,7 @@ function paintGraded(target, mode) {
             blank++;
         else {
             amb++;
-            if (a.verified)
-                bad++;
+            bad++;
         }
         const [x, y] = coords[i][3], color = { good: '#13823b', bad: '#d21f2b', blank: '#c57900', amb: '#805400' }[kind];
         const pt = (dx, dy) => { const p = map(x + 19 + dx, y + dy); return [p[0], p[1] + pad]; };
@@ -536,7 +498,7 @@ function paintGraded(target, mode) {
     g.font = `bold ${font}px Arial`;
     g.textAlign = 'right';
     g.textBaseline = 'middle';
-    g.fillText('PG: ' + (ambiguous ? 'Perlu verifikasi' : pg === '' ? '—' : fmt(+pg) + ' / ' + fmt(max)), w - font * .45, font * .85, w - font);
+    g.fillText('PG: ' + (pg === '' ? '—' : fmt(+pg) + ' / ' + fmt(max)), w - font * .45, font * .85, w - font);
     g.font = `${Math.round(font * .65)}px Arial`;
     g.fillStyle = '#263238';
     g.fillText(`Benar ${good}  ·  Salah ${bad}  ·  Kosong ${blank}${amb ? '  ·  Ganda ' + amb : ''}`, w - font * .45, font * 2.1, w - font);
@@ -569,18 +531,18 @@ catch (e) {
     notify('Gagal mengunduh foto koreksi');
 } };
 function fmt(v) { return Number(v.toFixed(4)).toLocaleString('id-ID'); }
-function updateScore() { var _a; let p = $('pgEdit'), e = $('essay'), max = (_a = cfg === null || cfg === void 0 ? void 0 : cfg.essayMax) !== null && _a !== void 0 ? _a : ''; e.max = max; let invalid = p.value === '' || p.validity.badInput || e.validity.badInput || (e.value !== '' && (!Number.isFinite(+e.value) || +e.value < 0 || (max !== '' && +e.value > +max))); $('autoPG').textContent = 'PG otomatis: ' + fmt(autoTotal) + (pgOverride ? ' (diubah manual)' : ''); $('scoreWarning').textContent = ambiguous ? 'Selesaikan verifikasi jawaban terlebih dahulu.' : invalid ? 'Periksa nilai PG atau esai.' : max !== '' ? 'Maksimum esai: ' + fmt(+max) : ''; $('score').textContent = ambiguous ? 'Perlu verifikasi' : invalid ? '—' : fmt(+p.value + (+e.value || 0)); $('next').disabled = $('saveResult').disabled = !!(ambiguous || invalid); renderGraded(); }
+function updateScore() { var _a; let p = $('pgEdit'), e = $('essay'), max = (_a = cfg === null || cfg === void 0 ? void 0 : cfg.essayMax) !== null && _a !== void 0 ? _a : ''; e.max = max; let invalid = p.value === '' || p.validity.badInput || e.validity.badInput || (e.value !== '' && (!Number.isFinite(+e.value) || +e.value < 0 || (max !== '' && +e.value > +max))); $('autoPG').textContent = 'PG otomatis: ' + fmt(autoTotal) + (pgOverride ? ' (diubah manual)' : ''); $('scoreWarning').textContent = invalid ? 'Periksa nilai PG atau esai.' : max !== '' ? 'Maksimum esai: ' + fmt(+max) : ''; $('score').textContent = invalid ? '—' : fmt(+p.value + (+e.value || 0)); $('next').disabled = $('saveResult').disabled = !!invalid; renderGraded(); }
 $('pgEdit').oninput = () => { pgOverride = true; updateScore(); };
 $('essay').oninput = updateScore;
 $('restorePG').onclick = () => { pgOverride = false; $('pgEdit').value = Number(autoTotal.toFixed(4)); updateScore(); };
 function resetFields() { photoView = 'graded'; $('photoZoom').value = 100; $('gradedPhoto').style.width = '100%'; for (let id of ['student', 'className', 'attendance', 'essay', 'pgEdit'])
-    $(id).value = ''; $('className').value = lastClass; $('attendance').value = nextAbsen; pgOverride = false; autoTotal = 0; ambiguous = 0; $('detail').open = false; }
+    $(id).value = ''; $('className').value = lastClass; $('attendance').value = nextAbsen; pgOverride = false; autoTotal = 0; $('detail').open = false; }
 function clearScan() { adjusting = false; drag = -1; boundaryUI(); resetFields(); $('result').hidden = true; $('scan').hidden = true; $('placeholder').hidden = false; if (img === null || img === void 0 ? void 0 : img.close)
     img.close(); img = null; points = []; answers = []; }
 function summary() { $('examSummary').textContent = cfg ? (cfg.examName ? cfg.examName + ' · ' : '') + cfg.n + ' soal · PG maks. ' + fmt(cfg.rows.reduce((s, r) => s + Math.max(+r.right, +r.wrong, +r.blank), 0)) + (cfg.essayMax !== '' && cfg.essayMax != null ? ' · Esai maks. ' + fmt(+cfg.essayMax) : '') : 'Atur kunci jawaban terlebih dahulu'; }
 $('next').onclick = () => __awaiter(void 0, void 0, void 0, function* () { if ((yield ask('Lanjut tanpa menyimpan hasil ini?')) !== 'yes')
     return; clearScan(); window.scrollTo(0, 0); });
-function pick(id) { stopLive(); if (!save()) {
+function pick(id) { if (!save()) {
     page('setup');
     return;
 } summary(); page('scan'); $(id).click(); }
@@ -645,8 +607,7 @@ catch (e) {
     notify('Penyimpanan gagal. Unduh backup atau kosongkan ruang.');
     return false;
 } }
-function page(p) { if (p !== 'scan')
-    stopLive(); $('photoPage').hidden = p !== 'photo'; if (p !== 'photo')
+function page(p) { $('photoPage').hidden = p !== 'photo'; if (p !== 'photo')
     releasePhoto(); $('editPage').hidden = p !== 'edit'; $('setup').hidden = p !== 'setup'; $('workspace').hidden = p !== 'scan'; $('recap').hidden = p !== 'recap'; $('result').hidden = p !== 'scan' || adjusting || !answers.length || points.length !== 4 || !img; for (let [id, v] of [['navScan', 'scan'], ['navRecap', 'recap'], ['navSetup', 'setup']])
     $(id).classList.toggle('active', p === v); if (p === 'recap')
     refresh(); window.scrollTo(0, 0); }
@@ -660,7 +621,6 @@ $('saveResult').onclick = () => __awaiter(void 0, void 0, void 0, function* () {
     const original = yield photoBlob('original'), graded = yield photoBlob('graded');
     yield putPhoto(r.id, { original, graded, pg: r.pg });
     r.hasPhoto = true;
-    r.verification = answers.map((a, i) => ({ number: i + 1, value: a.value, reason: a.reason || '', verified: !!a.verified }));
 }
 catch (e) {
     notify('Foto gagal disimpan. Periksa ruang browser dan coba lagi.');
@@ -790,218 +750,13 @@ function zip(files) { let enc = new TextEncoder(), parts = [], central = [], off
 } let [end, s, l] = block(22); l(0, 0x06054b50); s(8, Object.keys(files).length); s(10, Object.keys(files).length); l(12, central.reduce((a, b) => a + b.length, 0)); l(16, offset); return new Blob([...parts, ...central, end]); }
 function xlsx(rows) { let esc = s => String(s).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); let sheet = rows.map((r, i) => `<row r="${i + 1}">${r.map((v, j) => { let ref = String.fromCharCode(65 + j) + (i + 1); return typeof v === 'number' ? `<c r="${ref}"><v>${v}</v></c>` : `<c r="${ref}" t="inlineStr"><is><t xml:space="preserve">${esc(v !== null && v !== void 0 ? v : '')}</t></is></c>`; }).join('')}</row>`).join(''); return zip({ '[Content_Types].xml': '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>', '_rels/.rels': '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>', 'xl/workbook.xml': '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Rekap" sheetId="1" r:id="rId1"/></sheets></workbook>', 'xl/_rels/workbook.xml.rels': '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>', 'xl/worksheets/sheet1.xml': '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>' + sheet + '</sheetData></worksheet>' }); }
 $('export').onclick = () => { let rows = [['Absen', 'Nama', 'Kelas', 'Ujian', 'Benar', 'Salah', 'Kosong', 'PG', 'Esai', 'Nilai akhir'], ...selected().map(r => [r.absen, r.name, r.className, r.exam, r.good, r.bad, r.blank, r.pg, r.essay, r.pg + (r.essay || 0)])]; download(xlsx(rows), 'Rekap_' + ($('filterClass').value === '*' ? 'Semua' : $('filterClass').value || 'Tanpa_Kelas').replace(/[^\w-]/g, '_') + '.xlsx', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'); };
-let liveStream = null, liveTimer = null, liveEpoch = 0, livePrevious = null, liveSince = 0, liveBusy = false, liveFlash = false;
-function stopLive() { liveEpoch++; clearTimeout(liveTimer); liveTimer = null; liveStream === null || liveStream === void 0 ? void 0 : liveStream.getTracks().forEach(t => t.stop()); liveStream = null; const v = $('liveVideo'); v.pause(); v.srcObject = null; $('livePanel').hidden = true; livePrevious = null; liveSince = 0; liveBusy = false; liveFlash = false; }
-function previewBoundary(video) {
-    const W = Math.round(video.videoWidth * Math.min(1, 480 / Math.max(video.videoWidth, video.videoHeight))), H = Math.round(video.videoHeight * Math.min(1, 480 / Math.max(video.videoWidth, video.videoHeight)));
-    if (W < 20 || H < 20)
-        return null;
-    const c = document.createElement('canvas');
-    c.width = W;
-    c.height = H;
-    const t = c.getContext('2d', { willReadFrequently: true });
-    t.drawImage(video, 0, 0, W, H);
-    const d = t.getImageData(0, 0, W, H).data, g = new Float32Array(W * H);
-    for (let i = 0; i < g.length; i++)
-        g[i] = .299 * d[4 * i] + .587 * d[4 * i + 1] + .114 * d[4 * i + 2];
-    function pix(x, y) { x = Math.round(x); y = Math.round(y); return x >= 0 && y >= 0 && x < W && y < H ? g[y * W + x] : 255; }
-    function lines(vertical) { let U = vertical ? H : W, V = vertical ? W : H, edges = []; for (let u = 3; u < U - 3; u++)
-        for (let v = 4; v < V - 4; v++) {
-            let x = vertical ? v : u, y = vertical ? u : v;
-            let z = pix(x, y), a = vertical ? pix(x - 3, y) : pix(x, y - 3), b = vertical ? pix(x + 3, y) : pix(x, y + 3);
-            if (Math.max(a, b) - z > 12 && z < 210)
-                edges.push([u, v]);
-        } let all = []; for (let k = -12; k <= 12; k += 2) {
-        let m = k * .0125, off = Math.ceil(U * .26), votes = new Uint16Array(V + 2 * off + 4);
-        for (let [u, v] of edges)
-            votes[Math.round(v - m * u) + off]++;
-        for (let j = 2; j < votes.length - 2; j++)
-            if (votes[j] > U * .10 && votes[j] >= votes[j - 1] && votes[j] >= votes[j + 1])
-                all.push({ m, b: j - off, v: votes[j] });
-    } all.sort((a, b) => b.v - a.v); let out = []; for (let l of all) {
-        if (out.every(q => Math.abs(q.b - l.b) + Math.abs(q.m - l.m) * U * .5 > 7))
-            out.push(l);
-        if (out.length >= 10)
-            break;
-    } return out; }
-    let hs = lines(false), vs = lines(true), best = -Infinity, bp = null;
-    function cross(a, b) { let x = (b.m * a.b + b.b) / (1 - b.m * a.m); return [x, a.m * x + a.b]; }
-    function support(a, b) { let hit = 0; for (let i = 1; i < 30; i++) {
-        let x = a[0] + (b[0] - a[0]) * i / 30, y = a[1] + (b[1] - a[1]) * i / 30;
-        let z = 255;
-        for (let dx = -2; dx <= 2; dx++)
-            for (let dy = -2; dy <= 2; dy++)
-                z = Math.min(z, pix(x + dx, y + dy));
-        if (z < pix(x + 5, y + 5) - 7 || z < 100)
-            hit++;
-    } return hit / 29; }
-    for (const a of hs)
-        for (const b of hs) {
-            let dh = b.b - a.b + (b.m - a.m) * W / 2;
-            if (dh < H * .12 || Math.abs(a.m - b.m) > .12)
-                continue;
-            for (const l of vs)
-                for (const r of vs) {
-                    let dw = r.b - l.b + (r.m - l.m) * H / 2;
-                    if (dw < W * .12 || Math.abs(l.m - r.m) > .12)
-                        continue;
-                    let ratio = Math.max(dw / dh, dh / dw);
-                    if (ratio < 2.45 || ratio > 3.65 || Math.max(dw, dh) < Math.max(W, H) * .48)
-                        continue;
-                    let p = [cross(a, l), cross(a, r), cross(b, r), cross(b, l)];
-                    if (p.some(([x, y]) => x < 5 || y < 5 || x > W - 5 || y > H - 5))
-                        continue;
-                    let sup = p.map((q, i) => support(q, p[(i + 1) % 4]));
-                    if (Math.min(...sup) < .65)
-                        continue;
-                    let score = sup.reduce((a, b) => a + b, 0) + dw * dh / (W * H);
-                    if (score > best) {
-                        best = score;
-                        bp = p;
-                    }
-                }
-        }
-    if (!bp)
-        return null;
-    let sharp = 0, n = 0;
-    const xs = bp.map(p => p[0]), ys = bp.map(p => p[1]);
-    for (let y = Math.ceil(Math.min(...ys)) + 2; y < Math.max(...ys) - 2; y += 2)
-        for (let x = Math.ceil(Math.min(...xs)) + 2; x < Math.max(...xs) - 2; x += 2) {
-            let z = 4 * pix(x, y) - pix(x - 1, y) - pix(x + 1, y) - pix(x, y - 1) - pix(x, y + 1);
-            sharp += z * z;
-            n++;
-        }
-    return { p: bp.map(([x, y]) => [x / W, y / H]), sharp: n ? sharp / n : 0 };
-}
-function liveLoop(epoch) { if (epoch !== liveEpoch || !liveStream)
-    return; const v = $('liveVideo'), o = $('liveOverlay'); try {
-    if (v.readyState >= 2 && v.videoWidth) {
-        o.width = v.videoWidth;
-        o.height = v.videoHeight;
-        const g = o.getContext('2d');
-        const found = previewBoundary(v);
-        let stable = false;
-        if (found && found.sharp >= 45) {
-            const now = performance.now();
-            if (livePrevious && found.p.every((p, i) => Math.hypot(p[0] - livePrevious[i][0], p[1] - livePrevious[i][1]) < .018)) {
-                if (!liveSince)
-                    liveSince = now;
-                stable = now - liveSince >= 1000;
-            }
-            else {
-                liveSince = 0;
-                livePrevious = found.p;
-            }
-        }
-        else {
-            liveSince = 0;
-            livePrevious = null;
-        }
-        g.strokeStyle = found && found.sharp >= 45 ? '#22c55e' : '#facc15';
-        g.lineWidth = Math.max(4, o.width / 150);
-        if (found) {
-            g.beginPath();
-            found.p.forEach(([x, y], i) => i ? g.lineTo(x * o.width, y * o.height) : g.moveTo(x * o.width, y * o.height));
-            g.closePath();
-            g.stroke();
-        }
-        else
-            g.strokeRect(o.width * .08, o.height * .12, o.width * .84, o.height * .76);
-        $('liveStatus').textContent = !found ? 'Arahkan kamera ke kotak PG, seluruh batas harus terlihat.' : found.sharp < 45 ? 'Kurang tajam. Tahan kamera dan tambah cahaya.' : 'Batas ditemukan. Tahan stabil…';
-        if (stable) {
-            captureLive();
-            return;
-        }
-    }
-}
-catch (e) {
-    $('liveStatus').textContent = 'Deteksi belum berhasil. Gunakan Ambil sekarang.';
-} liveTimer = setTimeout(() => liveLoop(epoch), 400); }
-function startLive() {
-    return __awaiter(this, void 0, void 0, function* () { var _a, _b, _c, _d; if (!save()) {
-        page('setup');
-        return;
-    } stopLive(); summary(); page('scan'); const epoch = liveEpoch; $('livePanel').hidden = false; $('liveStatus').textContent = 'Membuka kamera…'; $('liveShot').disabled = true; $('liveTorch').hidden = true; try {
-        if (!((_a = navigator.mediaDevices) === null || _a === void 0 ? void 0 : _a.getUserMedia))
-            throw Error('Kamera browser tidak tersedia.');
-        const stream = yield navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: 'environment' }, width: { ideal: 1920 }, height: { ideal: 1080 } } });
-        if (epoch !== liveEpoch) {
-            stream.getTracks().forEach(t => t.stop());
-            return;
-        }
-        liveStream = stream;
-        const v = $('liveVideo');
-        v.srcObject = stream;
-        yield v.play();
-        if (epoch !== liveEpoch)
-            return;
-        $('liveShot').disabled = false;
-        $('liveTorch').hidden = !((_d = (_c = (_b = stream.getVideoTracks()[0]).getCapabilities) === null || _c === void 0 ? void 0 : _c.call(_b)) === null || _d === void 0 ? void 0 : _d.torch);
-        liveLoop(epoch);
-    }
-    catch (e) {
-        if (epoch !== liveEpoch)
-            return;
-        stopLive();
-        notify('Kamera tidak tersedia atau izin ditolak. Gunakan Foto Manual.');
-    } });
-}
-function captureLive() { const v = $('liveVideo'); if (liveBusy || !liveStream || !v.videoWidth || v.readyState < 2)
-    return; liveBusy = true; try {
-    const c = document.createElement('canvas');
-    c.width = v.videoWidth;
-    c.height = v.videoHeight;
-    c.getContext('2d').drawImage(v, 0, 0);
-    stopLive();
-    if (img === null || img === void 0 ? void 0 : img.close)
-        img.close();
-    img = c;
-    const scale = Math.min(1, 2400 / Math.max(c.width, c.height));
-    cv.width = Math.round(c.width * scale);
-    cv.height = Math.round(c.height * scale);
-    adjusting = false;
-    drag = -1;
-    boundaryUI();
-    points = [];
-    answers = [];
-    resetFields();
-    $('placeholder').hidden = true;
-    $('scan').hidden = false;
-    $('result').hidden = true;
-    draw();
-    $('hint').textContent = 'Mendeteksi area…';
-    setTimeout(() => { if (img !== c || $('workspace').hidden)
-        return; detect(); if (!adjusting && validBoundary(points))
-        $('read').click(); }, 30);
-}
-catch (e) {
-    stopLive();
-    notify('Foto gagal diambil. Coba Foto Manual.');
-} }
-$('autoCapture').onclick = startLive;
-$('liveShot').onclick = captureLive;
-$('liveClose').onclick = stopLive;
-$('liveTorch').onclick = () => __awaiter(void 0, void 0, void 0, function* () { try {
-    const t = liveStream === null || liveStream === void 0 ? void 0 : liveStream.getVideoTracks()[0];
-    if (!t)
-        return;
-    yield t.applyConstraints({ advanced: [{ torch: !liveFlash }] });
-    liveFlash = !liveFlash;
-    $('liveTorch').textContent = liveFlash ? 'Flash aktif' : 'Flash';
-}
-catch (e) {
-    notify('Flash tidak didukung');
-} });
-document.addEventListener('visibilitychange', () => { if (document.hidden)
-    stopLive(); });
-window.addEventListener('pagehide', stopLive);
 $('diagnostics').onclick = function () { var out = $('diagOutput'), storage = 'OK'; try {
     localStorage.setItem('pakkom-test', '1');
     localStorage.removeItem('pakkom-test');
 }
 catch (e) {
     storage = 'Gagal';
-} out.hidden = false; out.textContent = ['PakKom V2.6 Universal', 'Browser: ' + navigator.userAgent, 'HTTPS: ' + (location.protocol === 'https:'), 'Kamera live: ' + !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia), 'Penyimpanan lokal: ' + storage, 'IndexedDB: ' + !!window.indexedDB, 'Canvas: ' + !!ctx, 'Error terakhir: ' + (window.pakkomLastError || 'Tidak ada')].join('\n'); };
+} out.hidden = false; out.textContent = ['PakKom V2.8 Universal', 'Browser: ' + navigator.userAgent, 'HTTPS: ' + (location.protocol === 'https:'), 'Input foto: ' + ($('camera').type === 'file' ? 'Tersedia' : 'Tidak tersedia'), 'Penyimpanan lokal: ' + storage, 'IndexedDB: ' + !!window.indexedDB, 'Canvas: ' + !!ctx, 'Error terakhir: ' + (window.pakkomLastError || 'Tidak ada')].join('\n'); };
 page(cfg ? 'scan' : 'setup');
 window.pakkomReady = true;
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
