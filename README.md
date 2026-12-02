@@ -1,10 +1,3 @@
-PakKom LJK Scanner V2.5
+PakKom LJK Scanner V2.8 Universal
 
-Ganti index.html dan sw.js. Backup terlebih dahulu. Panduan dihapus. Deteksi menormalisasi orientasi berdasarkan sudut terpilih; periksa lingkaran sebelum Baca jawaban. Atur batas membuka layar khusus dengan rotasi dan zoom. Validasi kontras dapat menolak foto buram; ambil ulang jika diperlukan. Penyimpanan lama dipertahankan.
-
-Pembaruan V2.5: verifikasi arsiran meragukan dan ganda sebelum simpan. Ganda terkonfirmasi dihitung salah.
-
-Auto Capture: kamera HTTPS, deteksi batas dan ketajaman perkiraan, foto otomatis setelah stabil, fallback Foto Manual.
-
-## V2.6 Universal
-Inisialisasi dipindah setelah deklarasi kamera; sintaks ditranspilasi ke ES2016; fallback DOM dan diagnostik. Kunci penyimpanan lama dipertahankan. Gunakan HTTPS dan Chrome terbaru jika kamera tidak tersedia. Backup sebelum update.
+Versi publik: Auto Capture dan verifikasi wajib dihapus. Gunakan Ambil Foto atau Galeri, lalu Baca jawaban. Koreksi manual, rekap, pengaturan batas dan diagnostik tetap tersedia. Backup sebelum update. Ganti index.html, sw.js dan README.md.
