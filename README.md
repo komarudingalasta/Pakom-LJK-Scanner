@@ -5,3 +5,6 @@ Ganti index.html dan sw.js. Backup terlebih dahulu. Panduan dihapus. Deteksi men
 Pembaruan V2.5: verifikasi arsiran meragukan dan ganda sebelum simpan. Ganda terkonfirmasi dihitung salah.
 
 Auto Capture: kamera HTTPS, deteksi batas dan ketajaman perkiraan, foto otomatis setelah stabil, fallback Foto Manual.
+
+## V2.6 Universal
+Inisialisasi dipindah setelah deklarasi kamera; sintaks ditranspilasi ke ES2016; fallback DOM dan diagnostik. Kunci penyimpanan lama dipertahankan. Gunakan HTTPS dan Chrome terbaru jika kamera tidak tersedia. Backup sebelum update.
